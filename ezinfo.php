@@ -11,7 +11,7 @@ class ocexportasInfo
     public static function info()
     {
         return array( 'Name' => "ocexportas",
-                      'Version' => "1.3.7",
+                      'Version' => "1.3.8",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) OpencontentCoop; Copyright (C) 2026 7x",
                       'License' => "see the LICENSE file",

@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocexportas-ls",
-    "description": "Opencontent Export content As XML or CSV",
+    "name": "se7enxweb/ocexportas",
+    "description": "Exports Exponential content as XML or CSV.",
     "type": "exponential-extension",
     "authors": [        
         {
